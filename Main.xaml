@@ -159,7 +159,7 @@
       <AssemblyReference>System.Linq.AsyncEnumerable</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1453,683" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1379,683" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -922,7 +922,7 @@
                               </uix:VerifyExecutionTypeIntoOptions>
                             </uix:NTypeInto.VerifyOptions>
                           </uix:NTypeInto>
-                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT loginPwd'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="868,246" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="4f53a699-f5c7-44bd-ae9e-02b0efcbca95" Text="Brtr64++" Version="V5">
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="1" DisplayName="Type Into 'INPUT loginPwd'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="868,246" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="4f53a699-f5c7-44bd-ae9e-02b0efcbca95" Text="Brtr64++" Version="V5">
                             <uix:NTypeInto.Target>
                               <uix:TargetAnchorable BrowserURL="impfood.mfds.go.kr/CFFKK01F01" DesignTimeRectangle="747, 884, 544, 75" DesignTimeScaleFactor="1.25" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='loginPwd' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='loginPwd' tag='INPUT' type='password' class='' placeholder='PASSWORD' aaname='비밀번호 입력창' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5b2f44e9-9155-4f05-828d-1446d737072a" InformativeScreenshot="e19d777c62493828d35282c826cc2f75.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='로그인' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                 <uix:TargetAnchorable.PointOffset>
@@ -950,7 +950,7 @@
                               </uix:TargetAnchorable>
                             </uix:NClick.Target>
                           </uix:NClick>
-                          <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="10" DelayBefore="1" DisplayName="Click '더보기'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="868,194" sap2010:WorkflowViewState.IdRef="NClick_27" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="4f53a699-f5c7-44bd-ae9e-02b0efcbca95" Version="V5">
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="10" DelayBefore="2" DisplayName="Click '더보기'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="868,194" sap2010:WorkflowViewState.IdRef="NClick_27" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="4f53a699-f5c7-44bd-ae9e-02b0efcbca95" Version="V5">
                             <uix:NClick.Target>
                               <uix:TargetAnchorable BrowserURL="impfood.mfds.go.kr/CFR" DesignTimeRectangle="1096, 417, 29, 29" DesignTimeScaleFactor="1.25" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='content' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='content' tag='BUTTON' type='button' class='tab_more' aaname='더보기' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='더보기' /&gt;" Guid="96d8d291-7dd7-4d2a-b6af-b19157a38fcb" InformativeScreenshot="472885af0f3a7709fa40577604be6614.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='수입식품정보마루' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                 <uix:TargetAnchorable.PointOffset>
@@ -1564,8 +1564,8 @@ safeRowBL &amp; ".pdf"]</InArgument>
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="688,175" sap2010:WorkflowViewState.IdRef="LogMessage_24" Message="[&quot;B/L [&quot; &amp; currentBL &amp; &quot;] 적합 &quot; &amp; checkedCount.ToString &amp; &quot;건 선택 완료&quot;]" />
-                                                                <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="2" DisplayName="Click '출 력'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,245" sap2010:WorkflowViewState.IdRef="NClick_42" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ba416c07-f3cb-4af5-bd27-4c7aec928cfa" Version="V5">
+                                                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_24" Message="[&quot;B/L [&quot; &amp; currentBL &amp; &quot;] 적합 &quot; &amp; checkedCount.ToString &amp; &quot;건 선택 완료&quot;]" />
+                                                                <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="2" DisplayName="Click '출 력'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_42" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ba416c07-f3cb-4af5-bd27-4c7aec928cfa" Version="V5">
                                                                   <uix:NClick.Target>
                                                                     <uix:TargetAnchorable BrowserURL="impfood.mfds.go.kr/CFRAB01F01/getList" DesignTimeRectangle="1275, 551, 94, 30" DesignTimeScaleFactor="1.25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='    출 력   ' parentid='button_ar' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='    출 력   ' parentid='button_ar' tag='A' type='' class='far fa-chart-bar type1 bt8' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='출 력' /&gt;" Guid="645f4eec-402c-4479-a7e7-c1a0f85b731f" InformativeScreenshot="b5a3a3f076ff7dc63163d16235662c2a.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='수입신고 진행상황 :: 수입식품정보마루' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
                                                                       <uix:TargetAnchorable.PointOffset>
@@ -1751,13 +1751,13 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                                                               </Sequence>
                                                             </If.Then>
                                                             <If.Else>
-                                                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="722,283" sap2010:WorkflowViewState.IdRef="Sequence_51">
+                                                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,283" sap2010:WorkflowViewState.IdRef="Sequence_51">
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <Assign sap:VirtualizedContainerService.HintSize="688,175" sap2010:WorkflowViewState.IdRef="Assign_35">
+                                                                <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_35">
                                                                   <Assign.To>
                                                                     <OutArgument x:TypeArguments="x:Object">[CurrentRow("다운로드여부")]</OutArgument>
                                                                   </Assign.To>
@@ -1765,7 +1765,7 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                                                                     <InArgument x:TypeArguments="x:Object">["적합결과없음"]</InArgument>
                                                                   </Assign.Value>
                                                                 </Assign>
-                                                                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="688,48" sap2010:WorkflowViewState.IdRef="CommentOut_12">
+                                                                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="CommentOut_12">
                                                                   <ui:CommentOut.Body>
                                                                     <Sequence DisplayName="무시된 액티비티" sap:VirtualizedContainerService.HintSize="650,273" sap2010:WorkflowViewState.IdRef="Sequence_67">
                                                                       <sap:WorkflowViewStateService.ViewState>
@@ -1871,20 +1871,20 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                         <av:PointCollection x:Key="ConnectorLocation">305,170 375,170</av:PointCollection>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <Sequence DisplayName="ERP 업로드" sap:VirtualizedContainerService.HintSize="974,16940" sap2010:WorkflowViewState.IdRef="Sequence_54">
+                    <Sequence DisplayName="ERP 업로드" sap:VirtualizedContainerService.HintSize="974,4559" sap2010:WorkflowViewState.IdRef="Sequence_54">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                       <ui:KillProcess ContinueOnError="{x:Null}" Process="{x:Null}" AppliesTo="All" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="940,175" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="Neoweb" />
-                      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="ERP iU" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="940,16705" sap2010:WorkflowViewState.IdRef="NApplicationCard_12" ScopeGuid="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V2" WindowResize="Maximize">
+                      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="ERP iU" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="940,4324" sap2010:WorkflowViewState.IdRef="NApplicationCard_12" ScopeGuid="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V2" WindowResize="Maximize">
                         <uix:NApplicationCard.Body>
                           <ActivityAction x:TypeArguments="x:Object">
                             <ActivityAction.Argument>
                               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                             </ActivityAction.Argument>
-                            <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="938,16458" sap2010:WorkflowViewState.IdRef="Sequence_55">
+                            <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="938,4077" sap2010:WorkflowViewState.IdRef="Sequence_55">
                               <Sequence.Variables>
                                 <Variable x:TypeArguments="x:String" Name="twoweekage" />
                                 <Variable x:TypeArguments="x:String" Name="excelPath" />
@@ -2052,13 +2052,13 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </ui:InvokeCode>
-                              <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="904,13041" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_3">
+                              <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="904,660" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_3">
                                 <ueab:ExcelProcessScopeX.Body>
                                   <ActivityAction x:TypeArguments="ui:IExcelProcess">
                                     <ActivityAction.Argument>
                                       <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
                                     </ActivityAction.Argument>
-                                    <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="902,12971" sap2010:WorkflowViewState.IdRef="Sequence_62">
+                                    <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="486,590" sap2010:WorkflowViewState.IdRef="Sequence_62">
                                       <Sequence.Variables>
                                         <Variable x:TypeArguments="x:String" Name="currentBL" />
                                         <Variable x:TypeArguments="x:String" Name="declarationFile" />
@@ -2068,13 +2068,13 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                      <ueab:ExcelApplicationCard CreateNewFile="False" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="868,12911" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_3" ResizeWindow="None" WorkbookPath="[&quot;D:\수입신고필증\수입신고필증&quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;) &amp; &quot;\&quot; &amp; &quot;수입신고필증&quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;) &amp; &quot;.xlsx&quot;]">
+                                      <ueab:ExcelApplicationCard CreateNewFile="False" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="452,530" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_3" ResizeWindow="None" WorkbookPath="[&quot;D:\수입신고필증\수입신고필증&quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;) &amp; &quot;\&quot; &amp; &quot;수입신고필증&quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;) &amp; &quot;.xlsx&quot;]">
                                         <ueab:ExcelApplicationCard.Body>
                                           <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                                             <ActivityAction.Argument>
                                               <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
                                             </ActivityAction.Argument>
-                                            <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="866,12691" sap2010:WorkflowViewState.IdRef="Sequence_61">
+                                            <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="450,310" sap2010:WorkflowViewState.IdRef="Sequence_61">
                                               <Sequence.Variables>
                                                 <Variable x:TypeArguments="sd2:DataTable" Name="dtBLList" />
                                               </Sequence.Variables>
@@ -2083,14 +2083,14 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <ueab:ReadRangeX DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="832,170" sap2010:WorkflowViewState.IdRef="ReadRangeX_2" Range="[Excel.Sheet(&quot;Sheet1&quot;).Range(&quot;A:G&quot;)]" SaveTo="[dtBLList]" />
-                                              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtBLList]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="832,12461" sap2010:WorkflowViewState.IdRef="ForEachRow_3">
+                                              <ueab:ReadRangeX DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="ReadRangeX_2" Range="[Excel.Sheet(&quot;Sheet1&quot;).Range(&quot;A:G&quot;)]" SaveTo="[dtBLList]" />
+                                              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtBLList]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="832,4748" sap2010:WorkflowViewState.IdRef="ForEachRow_3">
                                                 <ui:ForEachRow.Body>
                                                   <ActivityAction x:TypeArguments="sd2:DataRow">
                                                     <ActivityAction.Argument>
                                                       <DelegateInArgument x:TypeArguments="sd2:DataRow" Name="CurrentRow" />
                                                     </ActivityAction.Argument>
-                                                    <Sequence DisplayName="본문" sap:VirtualizedContainerService.HintSize="830,12288" sap2010:WorkflowViewState.IdRef="Sequence_63">
+                                                    <Sequence DisplayName="본문" sap:VirtualizedContainerService.HintSize="830,4598" sap2010:WorkflowViewState.IdRef="Sequence_63">
                                                       <Sequence.Variables>
                                                         <Variable x:TypeArguments="x:String" Name="baseFolder" />
                                                         <Variable x:TypeArguments="x:String" Name="impFolder" />
@@ -2153,9 +2153,9 @@ FindIndex(Function(r) r("B/L번호(정제)").ToString.Trim = currentBL)]</InArgu
                                                         </sap:WorkflowViewStateService.ViewState>
                                                       </ui:CommentOut>
                                                       <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="796,175" sap2010:WorkflowViewState.IdRef="LogMessage_42" Message="[&quot;[STATUS] ExcelRow=&quot; &amp; matchedRowNo.ToString &amp; &quot; / BL=[&quot; &amp; currentBL &amp; &quot;] / E=[&quot; &amp; CurrentRow(&quot;다운로드여부&quot;).ToString.Trim &amp; &quot;] / F=[&quot; &amp; CurrentRow(&quot;신고필증업로드&quot;).ToString.Trim &amp; &quot;] / G=[&quot; &amp; CurrentRow(&quot;확인증업로드&quot;).ToString.Trim &amp; &quot;]&quot;]" />
-                                                      <If Condition="[CurrentRow(&quot;다운로드여부&quot;).ToString.Trim = &quot;다운완료&quot;]" sap:VirtualizedContainerService.HintSize="796,11584" sap2010:WorkflowViewState.IdRef="If_7">
+                                                      <If Condition="[CurrentRow(&quot;다운로드여부&quot;).ToString.Trim = &quot;다운완료&quot;]" sap:VirtualizedContainerService.HintSize="796,3894" sap2010:WorkflowViewState.IdRef="If_7">
                                                         <If.Then>
-                                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="794,11196" sap2010:WorkflowViewState.IdRef="Sequence_64">
+                                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="794,3506" sap2010:WorkflowViewState.IdRef="Sequence_64">
                                                             <Sequence.Variables>
                                                               <Variable x:TypeArguments="x:String" Name="Folderpath" />
                                                             </Sequence.Variables>
@@ -2200,16 +2200,16 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                               </Assign.Value>
                                                             </Assign>
                                                             <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="760,175" sap2010:WorkflowViewState.IdRef="LogMessage_46" Message="[&quot;[신고필증] BL=[&quot; &amp; currentBL &amp; &quot;] / File=[&quot; &amp; If(String.IsNullOrEmpty(declarationFile), &quot;없음&quot;, declarationFile) &amp; &quot;]&quot;]" />
-                                                            <If Condition="[(CurrentRow(&quot;신고필증업로드&quot;).ToString().Trim() &lt;&gt; &quot;업로드완료&quot; AndAlso Not String.IsNullOrEmpty(declarationFile)) OrElse (CurrentRow(&quot;다운로드여부&quot;).ToString().Trim() = &quot;다운완료&quot; AndAlso CurrentRow(&quot;확인증업로드&quot;).ToString().Trim() &lt;&gt; &quot;업로드완료&quot; AndAlso confirmationFiles IsNot Nothing AndAlso confirmationFiles.Length &gt; 0)]" sap:VirtualizedContainerService.HintSize="760,10374" sap2010:WorkflowViewState.IdRef="If_9">
+                                                            <If Condition="[(CurrentRow(&quot;신고필증업로드&quot;).ToString().Trim() &lt;&gt; &quot;업로드완료&quot; AndAlso Not String.IsNullOrEmpty(declarationFile)) OrElse (CurrentRow(&quot;다운로드여부&quot;).ToString().Trim() = &quot;다운완료&quot; AndAlso CurrentRow(&quot;확인증업로드&quot;).ToString().Trim() &lt;&gt; &quot;업로드완료&quot; AndAlso confirmationFiles IsNot Nothing AndAlso confirmationFiles.Length &gt; 0)]" sap:VirtualizedContainerService.HintSize="760,2684" sap2010:WorkflowViewState.IdRef="If_9">
                                                               <If.Then>
-                                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="758,9929" sap2010:WorkflowViewState.IdRef="Sequence_73">
+                                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,2239" sap2010:WorkflowViewState.IdRef="Sequence_73">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="724,175" sap2010:WorkflowViewState.IdRef="LogMessage_40" Message="[&quot;ERP 입력 예정 B/L : [&quot; &amp; currentBL &amp; &quot;] / 길이=&quot; &amp; currentBL.Length.ToString]" />
-                                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="2" DisplayName="Click 'BL번호'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,245" sap2010:WorkflowViewState.IdRef="NClick_58" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_40" Message="[&quot;ERP 입력 예정 B/L : [&quot; &amp; currentBL &amp; &quot;] / 길이=&quot; &amp; currentBL.Length.ToString]" />
+                                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="2" DisplayName="Click 'BL번호'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_58" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                     <uix:NClick.Target>
                                                                       <uix:TargetAnchorable ContentHash="9IwarG49fEOP51-OyWorUQ" DesignTimeRectangle="1164, 229, 231, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='P_TR_TO_LIST' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='mDataArea' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='tableLayoutPanel1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='oneGrid1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='oneGridItem3' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='bpPanelControl3' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='txtBL' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="a095d74d-408b-4d4e-8e3f-5ec92823f506" InformativeScreenshot="4c9cb25b1c5268415c170de55c88e6f3.jpg" IsResponsive="True" Reference="BlP1vrN3pkicaMkvnFDZUQ/Mbcf3NkbAE24WFJw0tpyWw" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                                                         <uix:TargetAnchorable.Anchors>
@@ -2220,7 +2220,7 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                       </uix:TargetAnchorable>
                                                                     </uix:NClick.Target>
                                                                   </uix:NClick>
-                                                                  <uix:NSetText DelayAfter="2" DisplayName="Set Text 'BL번호'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,246" sap2010:WorkflowViewState.IdRef="NSetText_3" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Text="[currentBL]" Version="V5">
+                                                                  <uix:NSetText DelayAfter="2" DisplayName="Set Text 'BL번호'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NSetText_3" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Text="[currentBL]" Version="V5">
                                                                     <uix:NSetText.Target>
                                                                       <uix:TargetAnchorable ContentHash="9IwarG49fEOP51-OyWorUQ" DesignTimeRectangle="1164, 229, 231, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='P_TR_TO_LIST' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='mDataArea' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='tableLayoutPanel1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='oneGrid1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='oneGridItem3' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='bpPanelControl3' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='txtBL' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="a095d74d-408b-4d4e-8e3f-5ec92823f506" InformativeScreenshot="4c9cb25b1c5268415c170de55c88e6f3.jpg" IsResponsive="True" Reference="BlP1vrN3pkicaMkvnFDZUQ/Mbcf3NkbAE24WFJw0tpyWw" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                                                                         <uix:TargetAnchorable.Anchors>
@@ -2231,12 +2231,12 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                       </uix:TargetAnchorable>
                                                                     </uix:NSetText.Target>
                                                                   </uix:NSetText>
-                                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="3" DelayBefore="2" DisplayName="Click 'push button btn_Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,245" sap2010:WorkflowViewState.IdRef="NClick_59" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="3" DelayBefore="2" DisplayName="Click 'push button btn_Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_59" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                     <uix:NClick.Target>
                                                                       <uix:TargetAnchorable ContentHash="mAbSbcDV9kiXGeeS6DXfeQ" DesignTimeRectangle="751, 16, 82, 45" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl automationid='btn_Search' /&gt;" Guid="7ae72adc-089e-43e5-960b-2b564ac2f6db" InformativeScreenshot="dad7496bdc84a2df75d160858c0cf5de.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/hQKoTc73qkW76iYRAVmWvg" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                                     </uix:NClick.Target>
                                                                   </uix:NClick>
-                                                                  <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="단일클릭" ClickType="[UiPath.UIAutomationNext.Enums.NClickType.Single]" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="0.05" DisplayName="Click '42690-26-341970M'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,276" sap2010:WorkflowViewState.IdRef="NClick_77" InteractionMode="Simulate" KeyModifiers="[UiPath.UIAutomationNext.Enums.NKeyModifiers.Ctrl]" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                  <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="단일클릭" ClickType="[UiPath.UIAutomationNext.Enums.NClickType.Single]" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="0.05" DisplayName="Click '42690-26-341970M'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,276" sap2010:WorkflowViewState.IdRef="NClick_77" InteractionMode="Simulate" KeyModifiers="[UiPath.UIAutomationNext.Enums.NKeyModifiers.Ctrl]" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                     <uix:NClick.Target>
                                                                       <uix:TargetAnchorable ContentHash="Zbm6Ofici0GjieBsCVHl1A" DesignTimeRectangle="168, 362, 162, 25" ElementType="Cell" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='P_TR_TO_LIST' /&gt;&lt;wnd ctrlname='mDataArea' /&gt;&lt;wnd ctrlname='tableLayoutPanel1' /&gt;&lt;wnd ctrlname='_flex' /&gt;&lt;ctrl name='2' role='row' /&gt;&lt;ctrl name='NO_TO' role='cell' /&gt;" Guid="346f1e79-d4f4-4dbd-af10-271f6e0079ec" InformativeScreenshot="e9425b0b587a0c4f501b7e18b8866b80.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/rG_wdMp2F0C5dgWgZH8pUQ" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                                     </uix:NClick.Target>
@@ -2246,13 +2246,13 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </uix:NClick>
-                                                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_26" InteractionMode="HardwareEvents" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Shortcuts="[d(hk)][k(Esc)][u(hk)]" Version="V5" />
-                                                                  <uix:NHover DisplayName="Hover '42690-26-341970M'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,297" sap2010:WorkflowViewState.IdRef="NHover_1" InteractionMode="SameAsCard" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_26" InteractionMode="HardwareEvents" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Shortcuts="[d(hk)][k(Esc)][u(hk)]" Version="V5" />
+                                                                  <uix:NHover DisplayName="Hover '42690-26-341970M'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NHover_1" InteractionMode="SameAsCard" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                     <uix:NHover.Target>
                                                                       <uix:TargetAnchorable ContentHash="Zbm6Ofici0GjieBsCVHl1A" DesignTimeRectangle="168, 362, 162, 25" ElementType="Cell" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='P_TR_TO_LIST' /&gt;&lt;wnd ctrlname='mDataArea' /&gt;&lt;wnd ctrlname='tableLayoutPanel1' /&gt;&lt;wnd ctrlname='_flex' /&gt;&lt;ctrl name='2' role='row' /&gt;&lt;ctrl name='NO_TO' role='cell' /&gt;" Guid="346f1e79-d4f4-4dbd-af10-271f6e0079ec" InformativeScreenshot="e9425b0b587a0c4f501b7e18b8866b80.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/rG_wdMp2F0C5dgWgZH8pUQ" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                                     </uix:NHover.Target>
                                                                   </uix:NHover>
-                                                                  <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="더블클릭" ClickType="[UiPath.UIAutomationNext.Enums.NClickType.Double]" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="2" DelayBefore="2" DisplayName="Click '42690-26-341970M'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,276" sap2010:WorkflowViewState.IdRef="NClick_76" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                  <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="더블클릭" ClickType="[UiPath.UIAutomationNext.Enums.NClickType.Double]" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="2" DelayBefore="2" DisplayName="Click '42690-26-341970M'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,276" sap2010:WorkflowViewState.IdRef="NClick_76" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                     <uix:NClick.Target>
                                                                       <uix:TargetAnchorable ContentHash="Zbm6Ofici0GjieBsCVHl1A" DesignTimeRectangle="168, 362, 162, 25" ElementType="Cell" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='P_TR_TO_LIST' /&gt;&lt;wnd ctrlname='mDataArea' /&gt;&lt;wnd ctrlname='tableLayoutPanel1' /&gt;&lt;wnd ctrlname='_flex' /&gt;&lt;ctrl name='2' role='row' /&gt;&lt;ctrl name='NO_TO' role='cell' /&gt;" Guid="346f1e79-d4f4-4dbd-af10-271f6e0079ec" InformativeScreenshot="e9425b0b587a0c4f501b7e18b8866b80.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/rG_wdMp2F0C5dgWgZH8pUQ" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                                     </uix:NClick.Target>
@@ -2262,7 +2262,7 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                   </uix:NClick>
-                                                                  <uix:NCheckState sap2010:Annotation.AnnotationText="통관등록 메뉴 check app state" DisplayName="Check App State '통관등록'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="724,7801" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                  <uix:NCheckState sap2010:Annotation.AnnotationText="통관등록 메뉴 check app state" DisplayName="Check App State '통관등록'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="724,7778" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                     <uix:NCheckState.IfExists>
                                                                       <Sequence DisplayName="타겟이 나타남" sap:VirtualizedContainerService.HintSize="722,7344" sap2010:WorkflowViewState.IdRef="Sequence_75">
                                                                         <sap:WorkflowViewStateService.ViewState>
@@ -2297,7 +2297,7 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                                   <uix:TargetAnchorable ContentHash="UDHi44rXAkG4vOY2_kpFKw" DesignTimeRectangle="1575, 121, 80, 24" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='P_TR_TO_IN' /&gt;&lt;wnd ctrlname='flowLayoutPanel2' /&gt;&lt;wnd ctrlname='btn첨부파일' /&gt;" Guid="4022530f-7b1b-467f-b1ff-aca0746ff2e9" InformativeScreenshot="1e8cdd2341698fef0e2b89395e5fae45.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/MF5Q0-hwUE299wkS-bNLsQ" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                                                 </uix:NClick.Target>
                                                                               </uix:NClick>
-                                                                              <uix:NCheckState DisplayName="Check App State '셀'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,6221" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                              <uix:NCheckState DelayBefore="1" DisplayName="Check App State '셀'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,6221" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                                 <uix:NCheckState.IfExists>
                                                                                   <Sequence DisplayName="타겟이 나타남" sap:VirtualizedContainerService.HintSize="650,1742" sap2010:WorkflowViewState.IdRef="Sequence_90">
                                                                                     <sap:WorkflowViewStateService.ViewState>
@@ -2354,7 +2354,7 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                                       </uix:NClick.Target>
                                                                                     </uix:NClick>
                                                                                     <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="616,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_5" Text="[declarationFile]" />
-                                                                                    <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="필증 업로드" ClickType="Single" DisplayName="Click 'Edit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,276" sap2010:WorkflowViewState.IdRef="NClick_69" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
+                                                                                    <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="필증 업로드" ClickType="Single" DisplayName="Click 'Edit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,276" sap2010:WorkflowViewState.IdRef="NClick_69" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                                       <uix:NClick.Target>
                                                                                         <uix:TargetAnchorable ContentHash="C5NnL7YS5UqXX6RbxLpJxg" DesignTimeRectangle="273, 508, 630, 19" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1148' /&gt;&lt;wnd ctrlid='1148' /&gt;&lt;wnd ctrlid='1148' /&gt;" Guid="00c4b42e-ba4a-4a0a-97b0-f3212d5316ea" InformativeScreenshot="a69fbd4c43af9d02c79f87afab0730db.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/c5VMJOhHQ0K55aEAu7rZFw" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='#32770' title='열기' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                                                       </uix:NClick.Target>
@@ -2364,10 +2364,10 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                                         </scg:Dictionary>
                                                                                       </sap:WorkflowViewStateService.ViewState>
                                                                                     </uix:NClick>
-                                                                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_23" InteractionMode="HardwareEvents" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5" />
-                                                                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_19" InteractionMode="HardwareEvents" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
-                                                                                    <ueab:WriteCellX AutoIncrementRow="True" Cell="[Excel.Sheet(&quot;Sheet1&quot;).Cell(&quot;F&quot; &amp; matchedRowNo.ToString)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="416,222" sap2010:WorkflowViewState.IdRef="WriteCellX_11" Value="[&quot;업로드완료&quot;]" />
-                                                                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_50" Message="[&quot;필증 업로드 완료&quot;]" />
+                                                                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_23" InteractionMode="HardwareEvents" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5" />
+                                                                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_19" InteractionMode="HardwareEvents" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
+                                                                                    <ueab:WriteCellX AutoIncrementRow="True" Cell="[Excel.Sheet(&quot;Sheet1&quot;).Cell(&quot;F&quot; &amp; matchedRowNo.ToString)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="616,222" sap2010:WorkflowViewState.IdRef="WriteCellX_11" Value="[&quot;업로드완료&quot;]" />
+                                                                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="LogMessage_50" Message="[&quot;필증 업로드 완료&quot;]" />
                                                                                     <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="2" DelayBefore="1" DisplayName="Click '파일추가'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_67" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c940c63d-4ac2-4805-bc16-5fd6c91dd9ee" Version="V5">
                                                                                       <uix:NClick.Target>
                                                                                         <uix:TargetAnchorable ContentHash="F7Q1aZ5w-0WtqNSSG7zOew" DesignTimeRectangle="19, 400, 100, 24" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='btnAdd' /&gt;" Guid="f87b9ec4-a7c8-4596-86a1-9a4dedc7c70c" InformativeScreenshot="8af27be6793a4d54941454a1d8b82843.jpg" Reference="BlP1vrN3pkicaMkvnFDZUQ/TMBPnIPAEU6trRgm2vjEiQ" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' ctrlname='AttachmentManager' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
@@ -2435,7 +2435,7 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                       </Sequence>
                                                                     </uix:NCheckState.IfExists>
                                                                     <uix:NCheckState.IfNotExists>
-                                                                      <Sequence DisplayName="타겟이 나타나지 않음" sap:VirtualizedContainerService.HintSize="522,90" sap2010:WorkflowViewState.IdRef="Sequence_76">
+                                                                      <Sequence DisplayName="타겟이 나타나지 않음" sap:VirtualizedContainerService.HintSize="722,90" sap2010:WorkflowViewState.IdRef="Sequence_76">
                                                                         <sap:WorkflowViewStateService.ViewState>
                                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -2455,14 +2455,14 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                                                                 </Sequence>
                                                               </If.Then>
                                                               <If.Else>
-                                                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="758,283" sap2010:WorkflowViewState.IdRef="Sequence_74">
+                                                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,283" sap2010:WorkflowViewState.IdRef="Sequence_74">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     </scg:Dictionary>
                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="724,175" sap2010:WorkflowViewState.IdRef="LogMessage_39" Message="[&quot;B/L [&quot; &amp; currentBL &amp; &quot;] 업로드할 신규 파일 없음&quot;]" />
-                                                                  <ui:Continue sap:VirtualizedContainerService.HintSize="524,48" sap2010:WorkflowViewState.IdRef="Continue_1" />
+                                                                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_39" Message="[&quot;B/L [&quot; &amp; currentBL &amp; &quot;] 업로드할 신규 파일 없음&quot;]" />
+                                                                  <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_1" />
                                                                 </Sequence>
                                                               </If.Else>
                                                             </If>
@@ -2527,7 +2527,7 @@ Now.ToString("yyyy-MM-dd")]</InArgument>
                             <av:Size x:Key="ShapeSize">110,70</av:Size>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <Sequence DisplayName="메일발송" sap:VirtualizedContainerService.HintSize="650,3657" sap2010:WorkflowViewState.IdRef="Sequence_96">
+                        <Sequence DisplayName="메일발송" sap:VirtualizedContainerService.HintSize="650,3656.9999999999995" sap2010:WorkflowViewState.IdRef="Sequence_96">
                           <Sequence.Variables>
                             <Variable x:TypeArguments="sd2:DataTable" Name="dtBLList" />
                             <Variable x:TypeArguments="x:String" Name="baseFolder" />
@@ -2687,7 +2687,7 @@ strUploadTable &amp;
                                                     <InArgument x:TypeArguments="x:String">[strUploadTable &amp; "&lt;/tbody&gt;&lt;/table&gt;"]</InArgument>
                                                   </Assign.Value>
                                                 </Assign>
-                                                <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="Existing" Body="[mailbody]" ConnectionId="43152e0b-693b-45cd-9784-43d57bb09751" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="452,432" sap2010:WorkflowViewState.IdRef="SendMail_3" IgnoreCRL="False" IsBodyHtml="True" SecureConnection="Auto" Subject="[&quot;[RPA 알림] 수입신고 필증 및 수입신고 확인증 처리결과 &quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;)]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;,&quot;cm@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
+                                                <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="Existing" Body="[mailbody]" ConnectionId="7a05dddc-7d4e-47df-9f22-7c1b57925425" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="452,432" sap2010:WorkflowViewState.IdRef="SendMail_3" IgnoreCRL="False" IsBodyHtml="True" SecureConnection="Auto" Subject="[&quot;[RPA 알림] 수입신고 필증 및 수입신고 확인증 처리결과 &quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;)]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;,&quot;cm@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
                                                   <ui:SendMail.AttachmentsBackup>
                                                     <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
                                                       <usau:BackupSlot.BackupValues>
@@ -2734,7 +2734,7 @@ strUploadTable &amp;
 "&lt;/div&gt;"]</InArgument>
                                                   </Assign.Value>
                                                 </Assign>
-                                                <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="Existing" Body="[mailbody2]" ConnectionId="43152e0b-693b-45cd-9784-43d57bb09751" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="452,432" sap2010:WorkflowViewState.IdRef="SendMail_4" IgnoreCRL="False" IsBodyHtml="True" SecureConnection="Auto" Subject="[&quot;[RPA 알림] 수입신고 필증 및 수입신고 확인증 처리결과 &quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;)]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;,&quot;cm@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
+                                                <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="Existing" Body="[mailbody2]" ConnectionId="7a05dddc-7d4e-47df-9f22-7c1b57925425" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="452,432" sap2010:WorkflowViewState.IdRef="SendMail_4" IgnoreCRL="False" IsBodyHtml="True" SecureConnection="Auto" Subject="[&quot;[RPA 알림] 수입신고 필증 및 수입신고 확인증 처리결과 &quot; &amp; Now.ToString(&quot;yyyy-MM-dd&quot;)]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;,&quot;cm@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
                                                   <ui:SendMail.AttachmentsBackup>
                                                     <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
                                                       <usau:BackupSlot.BackupValues>
