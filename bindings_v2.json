@@ -20,6 +20,26 @@
         "UseConnectionService": "True",
         "Connector": "uipath-mail-mail"
       }
+    },
+    {
+      "activityDisplayName": "Send SMTP Email",
+      "activityId": "SendMail_3",
+      "resource": "Connection",
+      "key": "7a05dddc-7d4e-47df-9f22-7c1b57925425",
+      "id": "Connection7a05dddc-7d4e-47df-9f22-7c1b579254257a05dddc-7d4e-47df-9f22-7c1b57925425False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "7a05dddc-7d4e-47df-9f22-7c1b57925425",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "UseConnectionService": "True",
+        "Connector": "uipath-mail-mail"
+      }
     }
   ]
 }
